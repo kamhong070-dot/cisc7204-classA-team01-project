@@ -1,0 +1,31 @@
+# macOS / system files
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+
+# Editor and temporary files
+*.swp
+*.swo
+*~
+*.tmp
+*.log
+
+# Python / notebook artifacts
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Credentials and private backups (never upload)
+*.env
+.env
+*credential*
+*ORIGINAL_WITH_CREDENTIALS*
+private_backup/
+
+# Keep the submission files below
+!technical_demo.mp4
+!cisc7204-Class_A-Team_01-FinalProjectArchive.zip
+!README.md
+!UPLOAD_INSTRUCTIONS.md
+!URL_FOR_SUBMISSION.md
