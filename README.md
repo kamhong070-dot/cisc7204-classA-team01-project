@@ -12,8 +12,7 @@ Repository: `https://github.com/kamhong070-dot/cisc7204-classA-team01-project`
 | `tech demo.mp4` | Original copy of the same video | Included only as a backup; not used for the link. |
 | `cisc7204-Class_A-Team_01-FinalProjectArchive.zip` | Full project archive | Sanitized version: hardcoded API credentials were removed before packaging. |
 | `cisc7204-Class_A-Team_01-FinalProjectArchive/` | Unzipped project source tree | Notebooks, data, modeling scripts/results, and standalone dashboard files. |
-| `URL_FOR_SUBMISSION.md` | Final public URL | Contains the verified raw GitHub video link. |
-| `UPLOAD_INSTRUCTIONS.md` | Step-by-step upload guide | Kept locally only; removed from the GitHub repository. |
+
 
 ## Final video URL
 
