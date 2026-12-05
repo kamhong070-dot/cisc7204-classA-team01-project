@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CISC7204 · Macao tourism and gaming dashboard</title>
+  <style>__STYLE__</style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell">
+      <div class="topline"><strong>CISC7204 · CLASS A · TEAM 01</strong><span>Proposal aligned · 12 Nov 2026</span></div>
+      <h1>Macao tourism, gaming &amp; economic contribution</h1>
+      <p>Interactive evidence for 2018–2024 · Dataset and modeling team handoffs</p>
+    </div>
+  </header>
+  <main class="shell">
+    <nav class="tabs" role="tablist" aria-label="Dashboard sections">
+      <button class="tab active" id="tab-overview" type="button" role="tab" aria-controls="overview" aria-selected="true" data-view="overview">Overview</button>
+      <button class="tab" id="tab-rq1" type="button" role="tab" aria-controls="rq1" aria-selected="false" data-view="rq1">RQ1 · Tourism &amp; gaming</button>
+      <button class="tab" id="tab-rq2" type="button" role="tab" aria-controls="rq2" aria-selected="false" data-view="rq2">RQ2 · Economic contribution</button>
+      <button class="tab" id="tab-model" type="button" role="tab" aria-controls="model" aria-selected="false" data-view="model">Modeling evidence</button>
+    </nav>
+    <div class="controls" id="controls">
+      <label>From month <input id="start" type="month" min="2018-01" max="2024-12" value="2018-01"></label>
+      <label>Through month <input id="end" type="month" min="2018-01" max="2024-12" value="2024-12"></label>
+      <label>Period <select id="period">
+        <option value="all">All 2018–2024</option><option value="pre">Pre-pandemic 2018–2019</option>
+        <option value="context">Pandemic context 2020–2022</option><option value="post">Post-pandemic 2023–2024</option>
+      </select></label>
+      <button id="download" type="button">Download filtered monthly CSV</button>
+    </div>
+    <div id="scope" class="scope" role="status"></div>
+
+    <section class="view active" id="overview" role="tabpanel" aria-labelledby="tab-overview">
+      <div class="section-title"><div><p class="eyebrow">Data context</p><h2>Shock, recovery and seasonality</h2></div><span class="tag">Monthly and annual patterns</span></div>
+      <p class="section-lead">Start with the observed time series, then compare their distributions and seasonal patterns before interpreting the research questions.</p>
+      <div class="card"><div id="monthly-index" class="chart"></div></div>
+      <div class="card"><div id="annual-index" class="chart"></div><p class="small-note">F&amp;B and retail turnover are annual in the source. Annual charts include only years with all 12 months selected.</p></div>
+      <h3 class="subheading">Modeling team's descriptive figures</h3>
+      <p class="fixed-note">The following supplied images describe the full 2018–2024 source; they stay fixed when you change filters above.</p>
+      <figure class="figure-card"><img src="model_figures/01_monthly_indicators.png" alt="Full monthly time series of visitor arrivals, hotel occupancy and gaming revenue from 2018 to 2024, with pandemic and reopening periods marked"><figcaption><strong>Monthly indicators.</strong> Visitor arrivals, hotel occupancy and GGR show the 2020 shock and the reopening period. Team modeling figure; full source, fixed.</figcaption></figure>
+      <figure class="figure-card"><img src="model_figures/02_period_distributions.png" alt="Three boxplot panels comparing visitor arrivals, hotel occupancy and GGR across pre-pandemic, pandemic and post-pandemic periods"><figcaption><strong>Distributions across three periods.</strong> Boxplots retain dispersion and outliers that the mean alone hides. Team modeling figure; fixed.</figcaption></figure>
+      <figure class="figure-card"><img src="model_figures/03_seasonality.png" alt="Month-of-year seasonal indices for visitors, hotel occupancy and GGR, comparing pre-pandemic and post-pandemic periods"><figcaption><strong>Seasonality.</strong> Each period's monthly index is scaled to its own period mean = 100; it compares calendar-month patterns, not annual levels. Team modeling figure; fixed.</figcaption></figure>
+    </section>
+
+    <section class="view" id="rq1" role="tabpanel" aria-labelledby="tab-rq1" hidden>
+      <div class="section-title"><div><p class="eyebrow">Research question 1</p><h2>Visitor volume and gaming revenue</h2></div><span class="tag">Monthly · 2018–2019 vs 2023–2024</span></div>
+      <div class="card"><div id="scatter" class="chart tall"></div><div id="scatter-note" class="notice"></div></div>
+      <div class="twocol">
+        <div class="card"><h3>Pre/post mean GGR and model test</h3><div id="rq1-table"></div><div id="rq1-test" class="small-note"></div><div id="rq1-interpretation" class="small-note"></div></div>
+        <div class="card"><div id="mean-ggr" class="chart short"></div></div>
+      </div>
+      <div class="notice warning">The team data have no “nationality × gaming revenue” series. The proposal's nationality bar chart cannot be calculated without inventing values. Nationality is also not the same as tourist status.</div>
+      <h3 class="subheading">Modeling team's RQ1 figures</h3>
+      <p class="fixed-note">These figures use the full pre/post source and do not change with the dashboard filters.</p>
+      <figure class="figure-card"><img src="model_figures/04_rq1_scatter.png" alt="Side-by-side pre-pandemic and post-pandemic scatterplots of arrivals versus GGR, with Pearson and Spearman correlations and fitted lines"><figcaption><strong>Separate-regime association.</strong> The modeling figure adds Spearman correlations to the Pearson and fitted-line view above. It is descriptive, not causal. Fixed.</figcaption></figure>
+      <figure class="figure-card"><img src="model_figures/06_ggr_per_arrival.png" alt="Time series of GGR divided by visitor arrivals, with pre and post period means and large pandemic outliers"><figcaption><strong>GGR per arrival is an aggregate intensity ratio.</strong> It is not per-tourist gaming spend: GGR includes gaming by visitors and residents, and the pandemic produced extreme denominator effects. Fixed.</figcaption></figure>
+    </section>
+
+    <section class="view" id="rq2" role="tabpanel" aria-labelledby="tab-rq2" hidden>
+      <div class="section-title"><div><p class="eyebrow">Research question 2</p><h2>Direct economic contribution</h2></div><span class="tag">Annual · 2018–2024</span></div>
+      <div class="card"><div id="share-chart" class="chart"></div><p id="share-note" class="small-note"></p></div>
+      <div class="card"><h3>GDP and employment shares, with year-over-year changes</h3><div id="share-table" class="table-wrap"></div><p class="small-note">YoY means percentage-point change from the preceding calendar year in the full source, even when that year is outside the filter.</p></div>
+      <div class="card"><div id="recovery" class="chart"></div></div>
+      <div class="card"><h3>Annual association with visitor arrivals</h3><p class="small-note">Fixed 2018–2024 results (n = 7 years), reproduced from the team PPT's RQ2 sensitivity analysis. Log–log slopes use HC3 robust 95% intervals. They do not change with the filters and do not identify the tourist-financed share or a causal effect.</p><div id="rq2-sensitivity" class="table-wrap"></div><p class="small-note">A 10% increase in arrivals is associated with about 8.78% higher gaming value added in this seven-year fit; the gaming employment interval includes zero. Pandemic shock and recovery may influence these annual relationships.</p></div>
+      <div class="notice">GDP shares use industry value added divided by production-approach GDP at current producer prices. For 2024, 166,695 ÷ 385,442 = 43.25%; the official 43.3% uses the 384,537 million MOP all-industry value-added denominator. Wholesale &amp; retail is a combined category in the value-added and employment series. These are direct industry shares, not tourist-financed shares.</div>
+      <h3 class="subheading">Modeling team's measure check</h3>
+      <p class="fixed-note">This full-source figure is a methodological comparison. Only the left-hand value-added series are valid GDP contribution shares.</p>
+      <figure class="figure-card"><img src="model_figures/08_gva_vs_receipts.png" alt="Two panels contrasting correct sector value-added shares of GDP with invalid sector receipts divided by GDP"><figcaption><strong>Value added versus receipts.</strong> The right panel shows why dividing sales or GGR by GDP would misstate sector GDP contribution. It is a warning, not a second contribution estimate. Fixed.</figcaption></figure>
+    </section>
+
+    <section class="view" id="model" role="tabpanel" aria-labelledby="tab-model" hidden>
+      <div class="section-title"><div><p class="eyebrow">Modeling handoff</p><h2>Correlation, robustness and limits</h2></div><span class="tag">Fixed full-sample evidence</span></div>
+      <p class="section-lead">The figures and estimates in this section come from the modeling team. They use specified full samples and are not recalculated when you change dashboard filters.</p>
+      <div id="model-evidence" class="card prose"></div>
+      <figure class="figure-card"><img src="model_figures/05_correlation_matrices.png" alt="Pearson correlation matrices for visitors, occupancy and GGR, separately for pre-pandemic, pandemic and post-pandemic periods"><figcaption><strong>Correlation matrices.</strong> Pairwise level correlations vary across the three periods. Correlation alone does not establish tourism's causal contribution to GGR. Fixed.</figcaption></figure>
+      <figure class="figure-card"><img src="model_figures/07_within_period_changes.png" alt="Pre and post scatterplots of month-on-month percentage changes in visitor arrivals and GGR, with fitted lines and correlations"><figcaption><strong>Within-period month-on-month changes.</strong> This robustness view removes the jump between regimes; both samples contain 23 changes. It does not by itself prove a change in elasticity. Fixed.</figcaption></figure>
+    </section>
+    <footer>Sources: data/RQ1.csv, data/RQ2.csv and the modeling results in this archive (6 Nov 2026 data snapshots); team PPT updated 9 Nov 2026; eight supplied modeling figures. Filters update descriptive charts and share tables. Supplied figures and full-sample model estimates remain fixed.</footer>
+  </main>
+  <dialog id="figure-dialog" aria-label="Expanded modeling figure"><button id="close-figure" type="button" aria-label="Close expanded figure">Close ×</button><img id="expanded-figure" alt=""></dialog>
+  <script>__PLOTLY__</script>
+  <script id="dashboard-data" type="application/json">__DATA__</script>
+  <script>__APP__</script>
+</body>
+</html>

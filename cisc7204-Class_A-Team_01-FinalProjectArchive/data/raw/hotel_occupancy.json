@@ -1,0 +1,437 @@
+{
+  "requestId": "962afb0a-83b1-4651-89ae-f30fbbb18dbf",
+  "success": true,
+  "errorType": null,
+  "errorMessage": null,
+  "value": {
+    "title": "酒店业场所入住率",
+    "unit": "%",
+    "minYear": "1997",
+    "maxYear": "2026",
+    "periodType": "月度",
+    "indicatorRemarks": null,
+    "values": [
+      {
+        "value": "91.5",
+        "periodString": "2018年1月",
+        "remarks": null
+      },
+      {
+        "value": "89.6",
+        "periodString": "2018年2月",
+        "remarks": null
+      },
+      {
+        "value": "89",
+        "periodString": "2018年3月",
+        "remarks": null
+      },
+      {
+        "value": "91.1",
+        "periodString": "2018年4月",
+        "remarks": null
+      },
+      {
+        "value": "89",
+        "periodString": "2018年5月",
+        "remarks": null
+      },
+      {
+        "value": "89.8",
+        "periodString": "2018年6月",
+        "remarks": null
+      },
+      {
+        "value": "91.9",
+        "periodString": "2018年7月",
+        "remarks": null
+      },
+      {
+        "value": "95.2",
+        "periodString": "2018年8月",
+        "remarks": null
+      },
+      {
+        "value": "86.7",
+        "periodString": "2018年9月",
+        "remarks": null
+      },
+      {
+        "value": "89.9",
+        "periodString": "2018年10月",
+        "remarks": null
+      },
+      {
+        "value": "94",
+        "periodString": "2018年11月",
+        "remarks": null
+      },
+      {
+        "value": "94.7",
+        "periodString": "2018年12月",
+        "remarks": null
+      },
+      {
+        "value": "93",
+        "periodString": "2019年1月",
+        "remarks": null
+      },
+      {
+        "value": "91.9",
+        "periodString": "2019年2月",
+        "remarks": null
+      },
+      {
+        "value": "90.8",
+        "periodString": "2019年3月",
+        "remarks": null
+      },
+      {
+        "value": "91.6",
+        "periodString": "2019年4月",
+        "remarks": null
+      },
+      {
+        "value": "90.1",
+        "periodString": "2019年5月",
+        "remarks": null
+      },
+      {
+        "value": "89.4",
+        "periodString": "2019年6月",
+        "remarks": null
+      },
+      {
+        "value": "93.1",
+        "periodString": "2019年7月",
+        "remarks": null
+      },
+      {
+        "value": "93",
+        "periodString": "2019年8月",
+        "remarks": null
+      },
+      {
+        "value": "84.6",
+        "periodString": "2019年9月",
+        "remarks": null
+      },
+      {
+        "value": "88.3",
+        "periodString": "2019年10月",
+        "remarks": null
+      },
+      {
+        "value": "91.9",
+        "periodString": "2019年11月",
+        "remarks": null
+      },
+      {
+        "value": "92",
+        "periodString": "2019年12月",
+        "remarks": null
+      },
+      {
+        "value": "81",
+        "periodString": "2020年1月",
+        "remarks": null
+      },
+      {
+        "value": "14.8",
+        "periodString": "2020年2月",
+        "remarks": null
+      },
+      {
+        "value": "23.2",
+        "periodString": "2020年3月",
+        "remarks": null
+      },
+      {
+        "value": "12.6",
+        "periodString": "2020年4月",
+        "remarks": null
+      },
+      {
+        "value": "11.8",
+        "periodString": "2020年5月",
+        "remarks": null
+      },
+      {
+        "value": "11.8",
+        "periodString": "2020年6月",
+        "remarks": null
+      },
+      {
+        "value": "12.1",
+        "periodString": "2020年7月",
+        "remarks": null
+      },
+      {
+        "value": "13.3",
+        "periodString": "2020年8月",
+        "remarks": null
+      },
+      {
+        "value": "17.1",
+        "periodString": "2020年9月",
+        "remarks": null
+      },
+      {
+        "value": "39.8",
+        "periodString": "2020年10月",
+        "remarks": null
+      },
+      {
+        "value": "44",
+        "periodString": "2020年11月",
+        "remarks": null
+      },
+      {
+        "value": "53.1",
+        "periodString": "2020年12月",
+        "remarks": null
+      },
+      {
+        "value": "40.3",
+        "periodString": "2021年1月",
+        "remarks": null
+      },
+      {
+        "value": "38.4",
+        "periodString": "2021年2月",
+        "remarks": null
+      },
+      {
+        "value": "55.2",
+        "periodString": "2021年3月",
+        "remarks": null
+      },
+      {
+        "value": "59",
+        "periodString": "2021年4月",
+        "remarks": null
+      },
+      {
+        "value": "62.1",
+        "periodString": "2021年5月",
+        "remarks": null
+      },
+      {
+        "value": "45.4",
+        "periodString": "2021年6月",
+        "remarks": null
+      },
+      {
+        "value": "63.7",
+        "periodString": "2021年7月",
+        "remarks": null
+      },
+      {
+        "value": "38.4",
+        "periodString": "2021年8月",
+        "remarks": null
+      },
+      {
+        "value": "49.5",
+        "periodString": "2021年9月",
+        "remarks": null
+      },
+      {
+        "value": "44.8",
+        "periodString": "2021年10月",
+        "remarks": null
+      },
+      {
+        "value": "46.5",
+        "periodString": "2021年11月",
+        "remarks": null
+      },
+      {
+        "value": "54.8",
+        "periodString": "2021年12月",
+        "remarks": null
+      },
+      {
+        "value": "43.9",
+        "periodString": "2022年1月",
+        "remarks": null
+      },
+      {
+        "value": "48.6",
+        "periodString": "2022年2月",
+        "remarks": null
+      },
+      {
+        "value": "30.7",
+        "periodString": "2022年3月",
+        "remarks": null
+      },
+      {
+        "value": "29.8",
+        "periodString": "2022年4月",
+        "remarks": null
+      },
+      {
+        "value": "34.3",
+        "periodString": "2022年5月",
+        "remarks": null
+      },
+      {
+        "value": "39.9",
+        "periodString": "2022年6月",
+        "remarks": null
+      },
+      {
+        "value": "38.8",
+        "periodString": "2022年7月",
+        "remarks": null
+      },
+      {
+        "value": "34.9",
+        "periodString": "2022年8月",
+        "remarks": null
+      },
+      {
+        "value": "37.5",
+        "periodString": "2022年9月",
+        "remarks": null
+      },
+      {
+        "value": "41.7",
+        "periodString": "2022年10月",
+        "remarks": null
+      },
+      {
+        "value": "38.6",
+        "periodString": "2022年11月",
+        "remarks": null
+      },
+      {
+        "value": "42.8",
+        "periodString": "2022年12月",
+        "remarks": null
+      },
+      {
+        "value": "71.4",
+        "periodString": "2023年1月",
+        "remarks": null
+      },
+      {
+        "value": "76.1",
+        "periodString": "2023年2月",
+        "remarks": null
+      },
+      {
+        "value": "77.1",
+        "periodString": "2023年3月",
+        "remarks": null
+      },
+      {
+        "value": "79.3",
+        "periodString": "2023年4月",
+        "remarks": null
+      },
+      {
+        "value": "78.7",
+        "periodString": "2023年5月",
+        "remarks": null
+      },
+      {
+        "value": "84.1",
+        "periodString": "2023年6月",
+        "remarks": null
+      },
+      {
+        "value": "89.4",
+        "periodString": "2023年7月",
+        "remarks": null
+      },
+      {
+        "value": "88.5",
+        "periodString": "2023年8月",
+        "remarks": null
+      },
+      {
+        "value": "78.3",
+        "periodString": "2023年9月",
+        "remarks": null
+      },
+      {
+        "value": "82.8",
+        "periodString": "2023年10月",
+        "remarks": null
+      },
+      {
+        "value": "83.1",
+        "periodString": "2023年11月",
+        "remarks": null
+      },
+      {
+        "value": "85.7",
+        "periodString": "2023年12月",
+        "remarks": null
+      },
+      {
+        "value": "85.9",
+        "periodString": "2024年1月",
+        "remarks": null
+      },
+      {
+        "value": "85.1",
+        "periodString": "2024年2月",
+        "remarks": null
+      },
+      {
+        "value": "83.7",
+        "periodString": "2024年3月",
+        "remarks": null
+      },
+      {
+        "value": "83.1",
+        "periodString": "2024年4月",
+        "remarks": null
+      },
+      {
+        "value": "83.3",
+        "periodString": "2024年5月",
+        "remarks": null
+      },
+      {
+        "value": "82.8",
+        "periodString": "2024年6月",
+        "remarks": null
+      },
+      {
+        "value": "89.1",
+        "periodString": "2024年7月",
+        "remarks": null
+      },
+      {
+        "value": "91.4",
+        "periodString": "2024年8月",
+        "remarks": null
+      },
+      {
+        "value": "84.7",
+        "periodString": "2024年9月",
+        "remarks": null
+      },
+      {
+        "value": "88.4",
+        "periodString": "2024年10月",
+        "remarks": null
+      },
+      {
+        "value": "89.5",
+        "periodString": "2024年11月",
+        "remarks": null
+      },
+      {
+        "value": "89.2",
+        "periodString": "2024年12月",
+        "remarks": null
+      }
+    ]
+  },
+  "responseTime": "2026-10-29T19:44:50"
+}

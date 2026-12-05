@@ -1,0 +1,3670 @@
+{
+  "2018": {
+    "tag": "STATISTICS",
+    "attributes": {
+      "lastupdate": "",
+      "nextupdate": ""
+    },
+    "children": [
+      {
+        "tag": "REPORT",
+        "children": [
+          {
+            "tag": "TITLE",
+            "attributes": {
+              "css": "formtitle"
+            },
+            "text": "2018年及2017年每月幸運博彩毛收入"
+          },
+          {
+            "tag": "HEADER",
+            "attributes": {
+              "css": "formheading"
+            },
+            "children": [
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "rowspan": "2"
+                }
+              },
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "colspan": "3"
+                },
+                "text": "月份毛收入"
+              },
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "colspan": "3"
+                },
+                "text": "累計毛收入"
+              },
+              {
+                "tag": "SUB",
+                "children": [
+                  {
+                    "tag": "COLUMN",
+                    "text": "2018年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "2017年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "變動率"
+                  }
+                ]
+              },
+              {
+                "tag": "SUB",
+                "children": [
+                  {
+                    "tag": "COLUMN",
+                    "text": "2018年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "2017年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "變動率"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "REMARKS",
+            "text": "* 1 港元 = 1.03澳門元 (單位: 百萬澳門元  )"
+          },
+          {
+            "tag": "DATA",
+            "children": [
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "一月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "26,260"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "19,255"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "36.4%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "26,260"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "19,255"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "36.4%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "二月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "24,300"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "22,991"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "5.7%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "50,560"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "42,246"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "19.7%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "三月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "25,950"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "21,232"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "22.2%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "76,510"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "63,479"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "20.5%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "四月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "25,728"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "20,162"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "27.6%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "102,239"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "83,640"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "22.2%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "五月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "25,489"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "22,742"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "12.1%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "127,727"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "106,382"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "20.1%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "六月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "22,490"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "19,994"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "12.5%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "150,217"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "126,377"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "18.9%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "七月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "25,327"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "22,964"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "10.3%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "175,544"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "149,340"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "17.5%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "八月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "26,559"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "22,676"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "17.1%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "202,103"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "172,016"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "17.5%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "九月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "21,952"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "21,362"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "2.8%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "224,055"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "193,378"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "15.9%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "27,328"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "26,633"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "2.6%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "251,383"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "220,010"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "14.3%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十一月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "24,995"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "23,033"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "8.5%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "276,378"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "243,043"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "13.7%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十二月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "26,468"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "22,699"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "16.6%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "302,846"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "265,743"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "14.0%"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2019": {
+    "tag": "STATISTICS",
+    "attributes": {
+      "lastupdate": "",
+      "nextupdate": ""
+    },
+    "children": [
+      {
+        "tag": "REPORT",
+        "children": [
+          {
+            "tag": "TITLE",
+            "attributes": {
+              "css": "formtitle"
+            },
+            "text": "2019年及2018年每月幸運博彩毛收入"
+          },
+          {
+            "tag": "HEADER",
+            "attributes": {
+              "css": "formheading"
+            },
+            "children": [
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "rowspan": "2"
+                }
+              },
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "colspan": "3"
+                },
+                "text": "月份毛收入"
+              },
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "colspan": "3"
+                },
+                "text": "累計毛收入"
+              },
+              {
+                "tag": "SUB",
+                "children": [
+                  {
+                    "tag": "COLUMN",
+                    "text": "2019年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "2018年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "變動率"
+                  }
+                ]
+              },
+              {
+                "tag": "SUB",
+                "children": [
+                  {
+                    "tag": "COLUMN",
+                    "text": "2019年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "2018年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "變動率"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "REMARKS",
+            "text": "* 1 港元 = 1.03澳門元 (單位: 百萬澳門元  )"
+          },
+          {
+            "tag": "DATA",
+            "children": [
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "一月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "24,942"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "26,260"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-5.0%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "24,942"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "26,260"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-5.0%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "二月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "25,370"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "24,300"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "4.4%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "50,312"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "50,560"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-0.5%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "三月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "25,840"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "25,950"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-0.4%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "76,152"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "76,510"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-0.5%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "四月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "23,588"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "25,728"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-8.3%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "99,739"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "102,239"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-2.4%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "五月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "25,952"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "25,489"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "1.8%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "125,691"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "127,727"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-1.6%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "六月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "23,812"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "22,490"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "5.9%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "149,503"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "150,217"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-0.5%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "七月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "24,453"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "25,327"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-3.5%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "173,956"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "175,544"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-0.9%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "八月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "24,262"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "26,559"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-8.6%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "198,218"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "202,103"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-1.9%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "九月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "22,079"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "21,952"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "0.6%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "220,297"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "224,055"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-1.7%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "26,443"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "27,328"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-3.2%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "246,740"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "251,383"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-1.8%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十一月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "22,877"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "24,995"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-8.5%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "269,617"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "276,378"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-2.4%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十二月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "22,838"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "26,468"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-13.7%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "292,455"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "302,846"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-3.4%"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2020": {
+    "tag": "STATISTICS",
+    "attributes": {
+      "lastupdate": "",
+      "nextupdate": ""
+    },
+    "children": [
+      {
+        "tag": "REPORT",
+        "children": [
+          {
+            "tag": "TITLE",
+            "attributes": {
+              "css": "formtitle"
+            },
+            "text": "2020年及2019年每月幸運博彩毛收入"
+          },
+          {
+            "tag": "HEADER",
+            "attributes": {
+              "css": "formheading"
+            },
+            "children": [
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "rowspan": "2"
+                }
+              },
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "colspan": "3"
+                },
+                "text": "月份毛收入"
+              },
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "colspan": "3"
+                },
+                "text": "累計毛收入"
+              },
+              {
+                "tag": "SUB",
+                "children": [
+                  {
+                    "tag": "COLUMN",
+                    "text": "2020年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "2019年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "變動率"
+                  }
+                ]
+              },
+              {
+                "tag": "SUB",
+                "children": [
+                  {
+                    "tag": "COLUMN",
+                    "text": "2020年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "2019年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "變動率"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "REMARKS",
+            "text": "* 1 港元 = 1.03澳門元 (單位: 百萬澳門元  )"
+          },
+          {
+            "tag": "DATA",
+            "children": [
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "一月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "22,126"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "24,942"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-11.3%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "22,126"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "24,942"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-11.3%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "二月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "3,104"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "25,370"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-87.8%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "25,229"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "50,312"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-49.9%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "三月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "5,257"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "25,840"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-79.7%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "30,486"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "76,152"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-60.0%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "四月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "754"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "23,588"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-96.8%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "31,240"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "99,739"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-68.7%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "五月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "1,764"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "25,952"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-93.2%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "33,004"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "125,691"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-73.7%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "六月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "716"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "23,812"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-97.0%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "33,720"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "149,503"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-77.4%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "七月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "1,344"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "24,453"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-94.5%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "35,064"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "173,956"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-79.8%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "八月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "1,330"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "24,262"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-94.5%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "36,394"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "198,218"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-81.6%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "九月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "2,211"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "22,079"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-90.0%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "38,605"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "220,297"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-82.5%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "7,270"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "26,443"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-72.5%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "45,875"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "246,740"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-81.4%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十一月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "6,748"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "22,877"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-70.5%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "52,623"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "269,617"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-80.5%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十二月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "7,818"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "22,838"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-65.8%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "60,441"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "292,455"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-79.3%"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2021": {
+    "tag": "STATISTICS",
+    "attributes": {
+      "lastupdate": "",
+      "nextupdate": ""
+    },
+    "children": [
+      {
+        "tag": "REPORT",
+        "children": [
+          {
+            "tag": "TITLE",
+            "attributes": {
+              "css": "formtitle"
+            },
+            "text": "2021年及2020年每月幸運博彩毛收入"
+          },
+          {
+            "tag": "HEADER",
+            "attributes": {
+              "css": "formheading"
+            },
+            "children": [
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "rowspan": "2"
+                }
+              },
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "colspan": "3"
+                },
+                "text": "月份毛收入"
+              },
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "colspan": "3"
+                },
+                "text": "累計毛收入"
+              },
+              {
+                "tag": "SUB",
+                "children": [
+                  {
+                    "tag": "COLUMN",
+                    "text": "2021年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "2020年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "變動率"
+                  }
+                ]
+              },
+              {
+                "tag": "SUB",
+                "children": [
+                  {
+                    "tag": "COLUMN",
+                    "text": "2021年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "2020年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "變動率"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "REMARKS",
+            "text": "* 1 港元 = 1.03澳門元 (單位: 百萬澳門元  )"
+          },
+          {
+            "tag": "DATA",
+            "children": [
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "一月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "8,024"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "22,126"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-63.7%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "8,024"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "22,126"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-63.7%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "二月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "7,312"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "3,104"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "135.6%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "15,336"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "25,229"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-39.2%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "三月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "8,306"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "5,257"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "58.0%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "23,642"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "30,486"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-22.5%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "四月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "8,401"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "754"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "1014.4%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "32,043"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "31,240"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "2.6%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "五月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "10,445"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "1,764"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "492.2%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "42,487"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "33,004"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "28.7%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "六月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "6,535"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "716"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "812.5%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "49,023"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "33,720"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "45.4%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "七月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "8,444"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "1,344"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "528.1%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "57,467"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "35,064"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "63.9%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "八月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "4,442"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "1,330"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "234.0%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "61,908"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "36,394"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "70.1%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "九月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "5,879"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "2,211"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "165.9%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "67,787"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "38,605"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "75.6%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "4,365"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "7,270"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-40.0%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "72,152"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "45,875"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "57.3%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十一月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "6,749"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "6,748"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "0.01%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "78,901"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "52,623"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "49.9%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十二月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "7,962"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "7,818"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "1.8%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "86,863"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "60,441"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "43.7%"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2022": {
+    "tag": "STATISTICS",
+    "attributes": {
+      "lastupdate": "",
+      "nextupdate": ""
+    },
+    "children": [
+      {
+        "tag": "REPORT",
+        "children": [
+          {
+            "tag": "TITLE",
+            "attributes": {
+              "css": "formtitle"
+            },
+            "text": "2022年及2021年每月幸運博彩毛收入"
+          },
+          {
+            "tag": "HEADER",
+            "attributes": {
+              "css": "formheading"
+            },
+            "children": [
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "rowspan": "2"
+                }
+              },
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "colspan": "3"
+                },
+                "text": "月份毛收入"
+              },
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "colspan": "3"
+                },
+                "text": "累計毛收入"
+              },
+              {
+                "tag": "SUB",
+                "children": [
+                  {
+                    "tag": "COLUMN",
+                    "text": "2022年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "2021年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "變動率"
+                  }
+                ]
+              },
+              {
+                "tag": "SUB",
+                "children": [
+                  {
+                    "tag": "COLUMN",
+                    "text": "2022年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "2021年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "變動率"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "REMARKS",
+            "text": "* 1 港元 = 1.03澳門元 (單位: 百萬澳門元  )"
+          },
+          {
+            "tag": "DATA",
+            "children": [
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "一月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "6,344"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "8,024"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-20.9%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "6,344"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "8,024"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-20.9%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "二月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "7,759"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "7,312"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "6.1%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "14,102"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "15,336"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-8.0%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "三月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "3,672"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "8,306"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-55.8%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "17,774"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "23,642"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-24.8%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "四月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "2,677"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "8,401"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-68.1%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "20,452"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "32,043"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-36.2%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "五月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "3,341"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "10,445"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-68.0%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "23,792"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "42,487"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-44.0%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "六月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "2,477"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "6,535"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-62.1%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "26,269"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "49,023"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-46.4%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "七月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "398"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "8,444"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-95.3%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "26,668"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "57,467"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-53.6%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "八月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "2,189"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "4,442"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-50.7%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "28,857"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "61,908"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-53.4%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "九月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "2,962"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "5,879"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-49.6%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "31,819"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "67,787"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-53.1%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "3,899"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "4,365"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-10.7%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "35,718"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "72,152"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-50.5%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十一月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "2,999"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "6,749"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-55.6%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "38,716"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "78,901"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-50.9%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十二月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "3,482"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "7,962"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-56.3%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "42,198"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "86,863"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-51.4%"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2023": {
+    "tag": "STATISTICS",
+    "attributes": {
+      "lastupdate": "",
+      "nextupdate": ""
+    },
+    "children": [
+      {
+        "tag": "REPORT",
+        "children": [
+          {
+            "tag": "TITLE",
+            "attributes": {
+              "css": "formtitle"
+            },
+            "text": "2023年及2022年每月幸運博彩毛收入"
+          },
+          {
+            "tag": "HEADER",
+            "attributes": {
+              "css": "formheading"
+            },
+            "children": [
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "rowspan": "2"
+                }
+              },
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "colspan": "3"
+                },
+                "text": "月份毛收入"
+              },
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "colspan": "3"
+                },
+                "text": "累計毛收入"
+              },
+              {
+                "tag": "SUB",
+                "children": [
+                  {
+                    "tag": "COLUMN",
+                    "text": "2023年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "2022年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "變動率"
+                  }
+                ]
+              },
+              {
+                "tag": "SUB",
+                "children": [
+                  {
+                    "tag": "COLUMN",
+                    "text": "2023年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "2022年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "變動率"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "REMARKS",
+            "text": "* 1 港元 = 1.03澳門元 (單位: 百萬澳門元  )"
+          },
+          {
+            "tag": "DATA",
+            "children": [
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "一月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "11,580"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "6,344"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "82.5%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "11,580"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "6,344"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "82.5%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "二月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "10,324"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "7,759"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "33.1%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "21,904"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "14,102"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "55.3%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "三月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "12,738"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "3,672"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "246.9%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "34,642"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "17,774"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "94.9%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "四月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "14,722"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "2,677"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "449.9%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "49,364"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "20,452"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "141.4%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "五月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "15,565"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "3,341"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "365.9%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "64,929"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "23,792"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "172.9%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "六月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "15,207"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "2,477"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "513.9%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "80,136"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "26,269"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "205.1%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "七月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "16,662"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "398"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "4082.9%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "96,798"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "26,668"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "263.0%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "八月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "17,213"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "2,189"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "686.4%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "114,011"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "28,857"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "295.1%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "九月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "14,937"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "2,962"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "404.2%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "128,947"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "31,819"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "305.3%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "19,501"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "3,899"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "400.2%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "148,449"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "35,718"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "315.6%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十一月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "16,043"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "2,999"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "435.0%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "164,492"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "38,716"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "324.9%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十二月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "18,567"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "3,482"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "433.3%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "183,059"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "42,198"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "333.8%"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "2024": {
+    "tag": "STATISTICS",
+    "attributes": {
+      "lastupdate": "",
+      "nextupdate": ""
+    },
+    "children": [
+      {
+        "tag": "REPORT",
+        "children": [
+          {
+            "tag": "TITLE",
+            "attributes": {
+              "css": "formtitle"
+            },
+            "text": "2024年及2023年每月幸運博彩毛收入"
+          },
+          {
+            "tag": "HEADER",
+            "attributes": {
+              "css": "formheading"
+            },
+            "children": [
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "rowspan": "2"
+                }
+              },
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "colspan": "3"
+                },
+                "text": "月份毛收入"
+              },
+              {
+                "tag": "COLUMN",
+                "attributes": {
+                  "colspan": "3"
+                },
+                "text": "累計毛收入"
+              },
+              {
+                "tag": "SUB",
+                "children": [
+                  {
+                    "tag": "COLUMN",
+                    "text": "2024年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "2023年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "變動率"
+                  }
+                ]
+              },
+              {
+                "tag": "SUB",
+                "children": [
+                  {
+                    "tag": "COLUMN",
+                    "text": "2024年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "2023年"
+                  },
+                  {
+                    "tag": "COLUMN",
+                    "text": "變動率"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "REMARKS",
+            "text": "* 1 港元 = 1.03澳門元 (單位: 百萬澳門元  )"
+          },
+          {
+            "tag": "DATA",
+            "children": [
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "一月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "19,337"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "11,580"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "67.0%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "19,337"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "11,580"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "67.0%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "二月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "18,486"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "10,324"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "79.1%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "37,823"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "21,904"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "72.7%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "三月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "19,503"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "12,738"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "53.1%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "57,326"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "34,642"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "65.5%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "四月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "18,545"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "14,722"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "26.0%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "75,872"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "49,364"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "53.7%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "五月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "20,188"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "15,565"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "29.7%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "96,059"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "64,929"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "47.9%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "六月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "17,694"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "15,207"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "16.4%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "113,753"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "80,136"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "41.9%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "七月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "18,595"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "16,662"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "11.6%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "132,348"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "96,798"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "36.7%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "八月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "19,754"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "17,213"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "14.8%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "152,102"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "114,011"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "33.4%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "九月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "17,253"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "14,937"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "15.5%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "169,355"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "128,947"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "31.3%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "20,787"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "19,501"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "6.6%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "190,142"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "148,449"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "28.1%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十一月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "18,438"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "16,043"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "14.9%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "208,580"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "164,492"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "26.8%"
+                  }
+                ]
+              },
+              {
+                "tag": "RECORD",
+                "children": [
+                  {
+                    "tag": "DATA",
+                    "attributes": {
+                      "css": "formheading"
+                    },
+                    "text": "十二月份"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "18,202"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "18,567"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "-2.0%"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "226,782"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "183,059"
+                  },
+                  {
+                    "tag": "DATA",
+                    "text": "23.9%"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

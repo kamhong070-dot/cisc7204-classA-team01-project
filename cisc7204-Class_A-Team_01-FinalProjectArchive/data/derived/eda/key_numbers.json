@@ -1,0 +1,887 @@
+{
+  "quality": {
+    "rows": 84,
+    "date_min": "2018-01-01",
+    "date_max": "2024-12-01",
+    "expected_months": 84,
+    "missing_months": 0,
+    "duplicate_months": 0,
+    "missing_cells": 0,
+    "nonpositive_visitors": 0,
+    "nonpositive_ggr": 0,
+    "occupancy_out_of_range": 0,
+    "monotonic_dates": true
+  },
+  "period_comparison": [
+    {
+      "variable": "visitor_arrivals",
+      "pre_mean": 3133743.5,
+      "pre_std": 329885.9002342951,
+      "pandemic_mean": 536198.0555555555,
+      "post_mean": 2630902.2083333335,
+      "post_std": 523325.06158002536,
+      "abs_change": -502841.2916666665,
+      "pct_change": -16.046025836724244,
+      "welch_t_p": 0.0002907599525367682,
+      "mannwhitney_p": 0.0004740065307879381,
+      "cohens_d": -1.1495297160386329,
+      "boot_ci95_diff_low": -751750.6,
+      "boot_ci95_diff_high": -269146.24166666693,
+      "mean_2019": 3283848.4166666665,
+      "mean_2024": 2910720.8333333335,
+      "recovery_2024_vs_2019_pct": 88.63749065153003
+    },
+    {
+      "variable": "hotel_occupancy",
+      "pre_mean": 90.92083333333333,
+      "pre_std": 2.4618796577565214,
+      "pandemic_mean": 38.727777777777774,
+      "post_mean": 83.77916666666667,
+      "post_std": 4.9799580203108125,
+      "abs_change": -7.141666666666666,
+      "pct_change": -7.854818752577786,
+      "welch_t_p": 3.7221697035425067e-07,
+      "mannwhitney_p": 4.843153516244716e-07,
+      "cohens_d": -1.81807062197972,
+      "boot_ci95_diff_low": -9.337604166666672,
+      "boot_ci95_diff_high": -5.037500000000008,
+      "mean_2019": 90.80833333333332,
+      "mean_2024": 86.35000000000001,
+      "recovery_2024_vs_2019_pct": 95.09039185096817
+    },
+    {
+      "variable": "gaming_revenue",
+      "pre_mean": 24804.25,
+      "pre_std": 1536.9222562443197,
+      "pandemic_mean": 5264.027777777777,
+      "post_mean": 17076.708333333332,
+      "post_std": 2730.5631284019796,
+      "abs_change": -7727.541666666668,
+      "pct_change": -31.154103295470204,
+      "welch_t_p": 2.85026376784133e-14,
+      "mannwhitney_p": 3.0636642336731697e-09,
+      "cohens_d": -3.4877272669068393,
+      "boot_ci95_diff_low": -8959.659374999997,
+      "boot_ci95_diff_high": -6555.067708333332,
+      "mean_2019": 24371.333333333332,
+      "mean_2024": 18898.5,
+      "recovery_2024_vs_2019_pct": 77.54397242662144
+    },
+    {
+      "variable": "ggr_per_arrival",
+      "pre_mean": 7982.169168005045,
+      "pre_std": 812.1738753054478,
+      "pandemic_mean": 16290.302684803428,
+      "post_mean": 6572.487321341449,
+      "post_std": 661.6714625397072,
+      "abs_change": -1409.681846663596,
+      "pct_change": -17.660385504156295,
+      "welch_t_p": 4.449945188224721e-08,
+      "mannwhitney_p": 4.6188471508331655e-07,
+      "cohens_d": -1.903034216797466,
+      "boot_ci95_diff_low": -1832.9403255447835,
+      "boot_ci95_diff_high": -996.6739998269986,
+      "mean_2019": 7448.4250238774,
+      "mean_2024": 6551.65061041585,
+      "recovery_2024_vs_2019_pct": 87.96021426560966
+    }
+  ],
+  "seasonality_tests": [
+    {
+      "scope": "Full (2018-2024)",
+      "variable": "visitor_arrivals",
+      "n": 84,
+      "anova_F": 0.09721764295205798,
+      "anova_p": 0.9999078335337208,
+      "lag12_autocorr": 0.27670870509984086,
+      "seasonal_range_index_pts": 26.46031568740449
+    },
+    {
+      "scope": "Full (2018-2024)",
+      "variable": "hotel_occupancy",
+      "n": 84,
+      "anova_F": 0.1172941926750007,
+      "anova_p": 0.9997669022139013,
+      "lag12_autocorr": 0.11625547458147904,
+      "seasonal_range_index_pts": 15.87256130302488
+    },
+    {
+      "scope": "Full (2018-2024)",
+      "variable": "gaming_revenue",
+      "n": 84,
+      "anova_F": 0.12255842765325775,
+      "anova_p": 0.9997112470446644,
+      "lag12_autocorr": 0.31271910624601496,
+      "seasonal_range_index_pts": 31.480402595576265
+    },
+    {
+      "scope": "Pre (2018-2019)",
+      "variable": "visitor_arrivals",
+      "n": 24,
+      "anova_F": 0.8812993569505828,
+      "anova_p": 0.579468851830035,
+      "lag12_autocorr": 0.14245836915201895,
+      "seasonal_range_index_pts": 27.13082611898517
+    },
+    {
+      "scope": "Pre (2018-2019)",
+      "variable": "hotel_occupancy",
+      "n": 24,
+      "anova_F": 7.052184495557989,
+      "anova_p": 0.0010572440933610866,
+      "lag12_autocorr": 0.7365053917705291,
+      "seasonal_range_index_pts": 9.29379955089135
+    },
+    {
+      "scope": "Pre (2018-2019)",
+      "variable": "gaming_revenue",
+      "n": 24,
+      "anova_F": 2.401808204277292,
+      "anova_p": 0.07381128154528144,
+      "lag12_autocorr": 0.5055752864117631,
+      "seasonal_range_index_pts": 19.633732122519334
+    },
+    {
+      "scope": "Pandemic (2020-2022)",
+      "variable": "visitor_arrivals",
+      "n": 36,
+      "anova_F": 1.1397771898411808,
+      "anova_p": 0.3758159177904658,
+      "lag12_autocorr": -0.19316231280475346,
+      "seasonal_range_index_pts": 200.70245602656152
+    },
+    {
+      "scope": "Pandemic (2020-2022)",
+      "variable": "hotel_occupancy",
+      "n": 36,
+      "anova_F": 0.5567327810046316,
+      "anova_p": 0.8440207946659559,
+      "lag12_autocorr": -0.5799636058772207,
+      "seasonal_range_index_pts": 67.651699899584
+    },
+    {
+      "scope": "Pandemic (2020-2022)",
+      "variable": "gaming_revenue",
+      "n": 36,
+      "anova_F": 1.2919728766001723,
+      "anova_p": 0.2872276966968981,
+      "lag12_autocorr": -0.15601601920563077,
+      "seasonal_range_index_pts": 180.67913775362132
+    },
+    {
+      "scope": "Post (2023-2024)",
+      "variable": "visitor_arrivals",
+      "n": 24,
+      "anova_F": 0.9956134630101758,
+      "anova_p": 0.4994543044289659,
+      "lag12_autocorr": 0.40079634569063277,
+      "seasonal_range_index_pts": 49.68001075296522
+    },
+    {
+      "scope": "Post (2023-2024)",
+      "variable": "hotel_occupancy",
+      "n": 24,
+      "anova_F": 1.3679615190491836,
+      "anova_p": 0.2987021816638135,
+      "lag12_autocorr": 0.632689096781339,
+      "seasonal_range_index_pts": 13.48784005570198
+    },
+    {
+      "scope": "Post (2023-2024)",
+      "variable": "gaming_revenue",
+      "n": 24,
+      "anova_F": 0.4824425779230317,
+      "anova_p": 0.8811647736610682,
+      "lag12_autocorr": 0.21725472967650006,
+      "seasonal_range_index_pts": 33.6071793695604
+    }
+  ],
+  "decomposition": [
+    {
+      "scope": "Pre (2018-2019)",
+      "variable": "visitor_arrivals",
+      "seasonal_amplitude_pct_of_mean": 28.452305851684194
+    },
+    {
+      "scope": "Pre (2018-2019)",
+      "variable": "gaming_revenue",
+      "seasonal_amplitude_pct_of_mean": 19.90048290233744
+    },
+    {
+      "scope": "Post (2023-2024)",
+      "variable": "visitor_arrivals",
+      "seasonal_amplitude_pct_of_mean": 41.59426276603237
+    },
+    {
+      "scope": "Post (2023-2024)",
+      "variable": "gaming_revenue",
+      "seasonal_amplitude_pct_of_mean": 21.527316247476026
+    }
+  ],
+  "correlations_rq1": [
+    {
+      "scope": "Full (2018-2024)",
+      "pair": "visitor_arrivals ~ gaming_revenue",
+      "transform": "levels",
+      "n": 84,
+      "pearson_r": 0.9603858663369422,
+      "pearson_p": 2.8753440521376606e-47,
+      "ci_low": 0.9394185695374394,
+      "ci_high": 0.9741929230795415,
+      "spearman_rho": 0.9182342816644731,
+      "spearman_p": 9.867066237567745e-35
+    },
+    {
+      "scope": "Full (2018-2024)",
+      "pair": "visitor_arrivals ~ hotel_occupancy",
+      "transform": "levels",
+      "n": 84,
+      "pearson_r": 0.9483359743035193,
+      "pearson_p": 1.2108933191050814e-42,
+      "ci_low": 0.9212470236519209,
+      "ci_high": 0.9662706236894022,
+      "spearman_rho": 0.945511799733686,
+      "spearman_p": 1.0144270219582842e-41
+    },
+    {
+      "scope": "Full (2018-2024)",
+      "pair": "hotel_occupancy ~ gaming_revenue",
+      "transform": "levels",
+      "n": 84,
+      "pearson_r": 0.9369258176381488,
+      "pearson_p": 3.4422034409527844e-39,
+      "ci_low": 0.9041485174198569,
+      "ci_high": 0.9587375030039187,
+      "spearman_rho": 0.9383634822603559,
+      "spearman_p": 1.3767183119760095e-39
+    },
+    {
+      "scope": "Full (2018-2024)",
+      "pair": "log_visitors ~ log_ggr",
+      "transform": "logs",
+      "n": 84,
+      "pearson_r": 0.9450662130382382,
+      "pearson_p": 1.403982043420329e-41,
+      "ci_low": 0.9163364509209746,
+      "ci_high": 0.9641150213864269,
+      "spearman_rho": 0.9182342816644731,
+      "spearman_p": 9.867066237567745e-35
+    },
+    {
+      "scope": "Full (2018-2024)",
+      "pair": "dlog_visitors_wp ~ dlog_ggr_wp",
+      "transform": "within-period MoM change",
+      "n": 81,
+      "pearson_r": 0.8738422508314867,
+      "pearson_p": 1.8523765965069367e-26,
+      "ci_low": 0.8100520137594145,
+      "ci_high": 0.9171899010242104,
+      "spearman_rho": 0.7162149954832882,
+      "spearman_p": 5.628860366785066e-14
+    },
+    {
+      "scope": "Full (2018-2024)",
+      "pair": "dlog_visitors ~ dlog_ggr",
+      "transform": "MoM change incl. regime boundary",
+      "n": 83,
+      "pearson_r": 0.8765769487927312,
+      "pearson_p": 1.883177114021792e-27,
+      "ci_low": 0.8149718742949672,
+      "ci_high": 0.9185906519829906,
+      "spearman_rho": 0.7273414214348684,
+      "spearman_p": 6.862290069927132e-15
+    },
+    {
+      "scope": "Pre (2018-2019)",
+      "pair": "visitor_arrivals ~ gaming_revenue",
+      "transform": "levels",
+      "n": 24,
+      "pearson_r": 0.3775734356248627,
+      "pearson_p": 0.06891367491696304,
+      "ci_low": -0.030471030037484234,
+      "ci_high": 0.677746237133606,
+      "spearman_rho": 0.2817391304347826,
+      "spearman_p": 0.18228277001095713
+    },
+    {
+      "scope": "Pre (2018-2019)",
+      "pair": "visitor_arrivals ~ hotel_occupancy",
+      "transform": "levels",
+      "n": 24,
+      "pearson_r": 0.6576539502039862,
+      "pearson_p": 0.0004786675445253468,
+      "ci_low": 0.3460604050785862,
+      "ci_high": 0.8385817082487355,
+      "spearman_rho": 0.6704402757704495,
+      "spearman_p": 0.00033715376081095235
+    },
+    {
+      "scope": "Pre (2018-2019)",
+      "pair": "hotel_occupancy ~ gaming_revenue",
+      "transform": "levels",
+      "n": 24,
+      "pearson_r": 0.374555421951494,
+      "pearson_p": 0.07134437750823557,
+      "ci_low": -0.03398252135978962,
+      "ci_high": 0.6758412076975511,
+      "spearman_rho": 0.1828473479373953,
+      "spearman_p": 0.39244621347093067
+    },
+    {
+      "scope": "Pre (2018-2019)",
+      "pair": "log_visitors ~ log_ggr",
+      "transform": "logs",
+      "n": 24,
+      "pearson_r": 0.39984298045858624,
+      "pearson_p": 0.05288157396876941,
+      "ci_low": -0.004245023221793341,
+      "ci_high": 0.6916797313060867,
+      "spearman_rho": 0.2817391304347826,
+      "spearman_p": 0.18228277001095713
+    },
+    {
+      "scope": "Pre (2018-2019)",
+      "pair": "dlog_visitors_wp ~ dlog_ggr_wp",
+      "transform": "within-period MoM change",
+      "n": 23,
+      "pearson_r": 0.6774619646612767,
+      "pearson_p": 0.0003833722374111907,
+      "ci_low": 0.36802670438858154,
+      "ci_high": 0.8518005582688543,
+      "spearman_rho": 0.6353754940711461,
+      "spearman_p": 0.0011229313311652742
+    },
+    {
+      "scope": "Pre (2018-2019)",
+      "pair": "dlog_visitors ~ dlog_ggr",
+      "transform": "MoM change incl. regime boundary",
+      "n": 23,
+      "pearson_r": 0.6774619646612767,
+      "pearson_p": 0.0003833722374111907,
+      "ci_low": 0.36802670438858154,
+      "ci_high": 0.8518005582688543,
+      "spearman_rho": 0.6353754940711461,
+      "spearman_p": 0.0011229313311652742
+    },
+    {
+      "scope": "Pandemic (2020-2022)",
+      "pair": "visitor_arrivals ~ gaming_revenue",
+      "transform": "levels",
+      "n": 36,
+      "pearson_r": 0.9165444529547284,
+      "pearson_p": 4.326581127233014e-15,
+      "ci_low": 0.8413539129641646,
+      "ci_high": 0.9569318488668656,
+      "spearman_rho": 0.8314028314028313,
+      "spearman_p": 3.402019232274728e-10
+    },
+    {
+      "scope": "Pandemic (2020-2022)",
+      "pair": "visitor_arrivals ~ hotel_occupancy",
+      "transform": "levels",
+      "n": 36,
+      "pearson_r": 0.7698146704970451,
+      "pearson_p": 4.062223270576726e-08,
+      "ci_low": 0.5906608923690085,
+      "ci_high": 0.876639820311959,
+      "spearman_rho": 0.8127172161546065,
+      "spearman_p": 1.7423589729739967e-09
+    },
+    {
+      "scope": "Pandemic (2020-2022)",
+      "pair": "hotel_occupancy ~ gaming_revenue",
+      "transform": "levels",
+      "n": 36,
+      "pearson_r": 0.8178740432017461,
+      "pearson_p": 1.1309350651876586e-09,
+      "ci_low": 0.669132153055407,
+      "ci_high": 0.9036103653119176,
+      "spearman_rho": 0.842322056147568,
+      "spearman_p": 1.1913412967207976e-10
+    },
+    {
+      "scope": "Pandemic (2020-2022)",
+      "pair": "log_visitors ~ log_ggr",
+      "transform": "logs",
+      "n": 36,
+      "pearson_r": 0.8635775278029163,
+      "pearson_p": 1.206837823394234e-11,
+      "ci_low": 0.7469660983673626,
+      "ci_high": 0.9286433282245369,
+      "spearman_rho": 0.8314028314028313,
+      "spearman_p": 3.402019232274728e-10
+    },
+    {
+      "scope": "Pandemic (2020-2022)",
+      "pair": "dlog_visitors_wp ~ dlog_ggr_wp",
+      "transform": "within-period MoM change",
+      "n": 35,
+      "pearson_r": 0.8788351542620998,
+      "pearson_p": 3.86167594599842e-12,
+      "ci_low": 0.7715495667514559,
+      "ci_high": 0.9375140893058368,
+      "spearman_rho": 0.7414565826330534,
+      "spearman_p": 3.479466167213847e-07
+    },
+    {
+      "scope": "Pandemic (2020-2022)",
+      "pair": "dlog_visitors ~ dlog_ggr",
+      "transform": "MoM change incl. regime boundary",
+      "n": 36,
+      "pearson_r": 0.8788074554050938,
+      "pearson_p": 1.822687324333036e-12,
+      "ci_low": 0.7736329727199762,
+      "ci_high": 0.9368555651391919,
+      "spearman_rho": 0.7490347490347491,
+      "spearman_p": 1.4808526611019608e-07
+    },
+    {
+      "scope": "Post (2023-2024)",
+      "pair": "visitor_arrivals ~ gaming_revenue",
+      "transform": "levels",
+      "n": 24,
+      "pearson_r": 0.8581252494783723,
+      "pearson_p": 8.255705378729714e-08,
+      "ci_low": 0.6954748806116836,
+      "ci_high": 0.9371238588920338,
+      "spearman_rho": 0.7382608695652173,
+      "spearman_p": 3.813703295283011e-05
+    },
+    {
+      "scope": "Post (2023-2024)",
+      "pair": "visitor_arrivals ~ hotel_occupancy",
+      "transform": "levels",
+      "n": 24,
+      "pearson_r": 0.9014147921549958,
+      "pearson_p": 1.8559166652262352e-09,
+      "ci_low": 0.7825862188453678,
+      "ci_high": 0.9568684677122781,
+      "spearman_rho": 0.842975286357206,
+      "spearman_p": 2.3401259758466038e-07
+    },
+    {
+      "scope": "Post (2023-2024)",
+      "pair": "hotel_occupancy ~ gaming_revenue",
+      "transform": "levels",
+      "n": 24,
+      "pearson_r": 0.769860225482505,
+      "pearson_p": 1.0887032507769508e-05,
+      "ci_low": 0.5315315910708832,
+      "ci_high": 0.8952354735656213,
+      "spearman_rho": 0.5828621691014737,
+      "spearman_p": 0.002798649471995678
+    },
+    {
+      "scope": "Post (2023-2024)",
+      "pair": "log_visitors ~ log_ggr",
+      "transform": "logs",
+      "n": 24,
+      "pearson_r": 0.8956524331671817,
+      "pearson_p": 3.3724455555956743e-09,
+      "ci_low": 0.77071580732599,
+      "ci_high": 0.9542694504024201,
+      "spearman_rho": 0.7382608695652173,
+      "spearman_p": 3.813703295283011e-05
+    },
+    {
+      "scope": "Post (2023-2024)",
+      "pair": "dlog_visitors_wp ~ dlog_ggr_wp",
+      "transform": "within-period MoM change",
+      "n": 23,
+      "pearson_r": 0.6559117767161894,
+      "pearson_p": 0.0006782577599673705,
+      "ci_low": 0.33401011398778385,
+      "ci_high": 0.8407931647802656,
+      "spearman_rho": 0.7381422924901185,
+      "spearman_p": 5.8004717164973785e-05
+    },
+    {
+      "scope": "Post (2023-2024)",
+      "pair": "dlog_visitors ~ dlog_ggr",
+      "transform": "MoM change incl. regime boundary",
+      "n": 24,
+      "pearson_r": 0.9100416636941848,
+      "pearson_p": 7.062810620872885e-10,
+      "ci_low": 0.8005204958207209,
+      "ci_high": 0.9607429553950609,
+      "spearman_rho": 0.7695652173913042,
+      "spearman_p": 1.1025001346267028e-05
+    }
+  ],
+  "correlations_detrended": [
+    {
+      "period": "Pre (2018-2019)",
+      "pair": "visitor_arrivals ~ gaming_revenue",
+      "transform": "within-period linear-detrended",
+      "n": 24,
+      "pearson_r": 0.6106733470668895,
+      "pearson_p": 0.0015272388266723456,
+      "ci_low": 0.27502077522922225,
+      "ci_high": 0.8136386724845107,
+      "spearman_rho": 0.5382608695652172,
+      "spearman_p": 0.006661450969899973
+    },
+    {
+      "period": "Pre (2018-2019)",
+      "pair": "log_visitors ~ log_ggr",
+      "transform": "within-period linear-detrended",
+      "n": 24,
+      "pearson_r": 0.6386147630009346,
+      "pearson_p": 0.0007836519217984185,
+      "ci_low": 0.316834033863568,
+      "ci_high": 0.8285639827330049,
+      "spearman_rho": 0.5426086956521738,
+      "spearman_p": 0.006152756669820387
+    },
+    {
+      "period": "Post (2023-2024)",
+      "pair": "visitor_arrivals ~ gaming_revenue",
+      "transform": "within-period linear-detrended",
+      "n": 24,
+      "pearson_r": 0.6959022202110982,
+      "pearson_p": 0.00015928798828342592,
+      "ci_low": 0.4066603962605786,
+      "ci_high": 0.8583434120734483,
+      "spearman_rho": 0.7017391304347826,
+      "spearman_p": 0.00013271027142027584
+    },
+    {
+      "period": "Post (2023-2024)",
+      "pair": "log_visitors ~ log_ggr",
+      "transform": "within-period linear-detrended",
+      "n": 24,
+      "pearson_r": 0.7755343445628576,
+      "pearson_p": 8.514291598136415e-06,
+      "ci_low": 0.5415596837416622,
+      "ci_high": 0.8979966068494661,
+      "spearman_rho": 0.7869565217391304,
+      "spearman_p": 5.078219118808645e-06
+    }
+  ],
+  "correlation_change_tests": [
+    {
+      "pair": "visitor_arrivals ~ gaming_revenue",
+      "transform": "levels",
+      "pre_r": 0.3775734356248627,
+      "pre_n": 24,
+      "post_r": 0.8581252494783723,
+      "post_n": 24,
+      "fisher_z": -2.8805685371648573,
+      "p_two_sided": 0.003969586361310284
+    },
+    {
+      "pair": "visitor_arrivals ~ hotel_occupancy",
+      "transform": "levels",
+      "pre_r": 0.6576539502039862,
+      "pre_n": 24,
+      "post_r": 0.9014147921549958,
+      "post_n": 24,
+      "fisher_z": -2.2392510526159124,
+      "p_two_sided": 0.025139585737450565
+    },
+    {
+      "pair": "hotel_occupancy ~ gaming_revenue",
+      "transform": "levels",
+      "pre_r": 0.374555421951494,
+      "pre_n": 24,
+      "post_r": 0.769860225482505,
+      "post_n": 24,
+      "fisher_z": -2.0293566340016884,
+      "p_two_sided": 0.04242197874482101
+    },
+    {
+      "pair": "log_visitors ~ log_ggr",
+      "transform": "logs",
+      "pre_r": 0.39984298045858624,
+      "pre_n": 24,
+      "post_r": 0.8956524331671817,
+      "post_n": 24,
+      "fisher_z": -3.3257006450383835,
+      "p_two_sided": 0.0008819659592445017
+    },
+    {
+      "pair": "dlog_visitors_wp ~ dlog_ggr_wp",
+      "transform": "within-period MoM change",
+      "pre_r": 0.6774619646612767,
+      "pre_n": 23,
+      "post_r": 0.6559117767161894,
+      "post_n": 23,
+      "fisher_z": 0.12270768686295813,
+      "p_two_sided": 0.9023385766357781
+    },
+    {
+      "pair": "visitor_arrivals ~ gaming_revenue",
+      "transform": "within-period linear-detrended",
+      "pre_r": 0.6106733470668895,
+      "pre_n": 24,
+      "post_r": 0.6959022202110982,
+      "post_n": 24,
+      "fisher_z": -0.4838391151694078,
+      "p_two_sided": 0.6285000527977254
+    },
+    {
+      "pair": "log_visitors ~ log_ggr",
+      "transform": "within-period linear-detrended",
+      "pre_r": 0.6386147630009346,
+      "pre_n": 24,
+      "post_r": 0.7755343445628576,
+      "post_n": 24,
+      "fisher_z": -0.9015876900527,
+      "p_two_sided": 0.3672759326150956
+    }
+  ],
+  "correlations_rq2": [
+    {
+      "x": "total_income",
+      "y": "gaming_income",
+      "n": 7,
+      "pearson_r": 0.992308259913889,
+      "pearson_p": 9.9248384310448e-06,
+      "ci_low": 0.9466453726205732,
+      "ci_high": 0.9989129619038212,
+      "spearman_rho": 0.9642857142857145,
+      "spearman_p": 0.0004541491691941689
+    },
+    {
+      "x": "total_income",
+      "y": "total_employment",
+      "n": 7,
+      "pearson_r": 0.12063033281210059,
+      "pearson_p": 0.7966983360934339,
+      "ci_low": -0.6956282439230682,
+      "ci_high": 0.800937041790674,
+      "spearman_rho": 0.10714285714285716,
+      "spearman_p": 0.8191508555699912
+    },
+    {
+      "x": "gaming_income",
+      "y": "gaming_employment",
+      "n": 7,
+      "pearson_r": 0.4310438888953623,
+      "pearson_p": 0.3342785395388788,
+      "ci_low": -0.4767902586037818,
+      "ci_high": 0.8939346294632857,
+      "spearman_rho": 0.5357142857142858,
+      "spearman_p": 0.21521745567801273
+    },
+    {
+      "x": "restaurant_income",
+      "y": "retail_income",
+      "n": 7,
+      "pearson_r": 0.6388611980807828,
+      "pearson_p": 0.12246119771161412,
+      "ci_low": -0.22009195640513898,
+      "ci_high": 0.9397898810805215,
+      "spearman_rho": 0.7500000000000002,
+      "spearman_p": 0.05218140045705776
+    },
+    {
+      "x": "visitors_annual",
+      "y": "gaming_income",
+      "n": 7,
+      "pearson_r": 0.9731544424566199,
+      "pearson_p": 0.00022354260357742263,
+      "ci_low": 0.8238370527712099,
+      "ci_high": 0.9961744607797582,
+      "spearman_rho": 0.9642857142857145,
+      "spearman_p": 0.0004541491691941689
+    }
+  ],
+  "outliers_level": [
+    {
+      "date": "2019-09",
+      "regime": "Pre (2018-2019)",
+      "variable": "hotel_occupancy",
+      "value": 84.6,
+      "z_within_regime": -2.5674826604211165,
+      "method": "IQR(1.5×) outside [85.5,96.3]",
+      "classification": "A",
+      "evidence_or_note": "访客与入住率的季节性低谷月（Pre 期 9 月指数 85.0），真实季节效应"
+    },
+    {
+      "date": "2020-01",
+      "regime": "Pandemic (2020-2022)",
+      "variable": "visitor_arrivals",
+      "value": 2850465.0,
+      "z_within_regime": 4.926728929540832,
+      "method": "IQR(1.5×) outside [-158198.2,1145287.8]; |z|>3 within regime",
+      "classification": "A",
+      "evidence_or_note": "疫情前最后一个正常月份，因被划入 Pandemic 期而被判“异常高”；体制边界月，非数据错误"
+    },
+    {
+      "date": "2020-01",
+      "regime": "Pandemic (2020-2022)",
+      "variable": "hotel_occupancy",
+      "value": 81.0,
+      "z_within_regime": 2.5665977184146302,
+      "method": "IQR(1.5×) outside [5.7,71.8]",
+      "classification": "A",
+      "evidence_or_note": "疫情前最后一个正常月份，因被划入 Pandemic 期而被判“异常高”；体制边界月，非数据错误"
+    },
+    {
+      "date": "2020-01",
+      "regime": "Pandemic (2020-2022)",
+      "variable": "gaming_revenue",
+      "value": 22126.0,
+      "z_within_regime": 4.243282983550685,
+      "method": "IQR(1.5×) outside [-4568.1,14618.9]; |z|>3 within regime",
+      "classification": "A",
+      "evidence_or_note": "疫情前最后一个正常月份，因被划入 Pandemic 期而被判“异常高”；体制边界月，非数据错误"
+    },
+    {
+      "date": "2023-01",
+      "regime": "Post (2023-2024)",
+      "variable": "hotel_occupancy",
+      "value": 71.4,
+      "z_within_regime": -2.4857973935077564,
+      "method": "IQR(1.5×) outside [72.2,98.2]",
+      "classification": "A",
+      "evidence_or_note": "全面通关重启首月，相对 Post 期仍偏低；体制边界月，非数据错误"
+    },
+    {
+      "date": "2023-02",
+      "regime": "Post (2023-2024)",
+      "variable": "gaming_revenue",
+      "value": 10324.0,
+      "z_within_regime": -2.473009418128799,
+      "method": "IQR(1.5×) outside [10518.0,23738.0]",
+      "classification": "A",
+      "evidence_or_note": "重启后第二个月（GGR 仍处爬坡初期），体制边界月，非数据错误"
+    }
+  ],
+  "outliers_growth": [],
+  "gdp_gva_shares": [
+    {
+      "year": 2018,
+      "gdp_production_approach_mop_mn": 438251.0,
+      "gva_all_industries_mop_mn": 437742.0,
+      "gva_tertiary_mop_mn": 419517.0,
+      "gva_gaming_mop_mn": 222507.0,
+      "gva_fb_mop_mn": 6863.0,
+      "gva_wholesale_retail_mop_mn": 25499.0,
+      "import_duties_mop_mn": 510.0,
+      "gaming_gva_share_of_gdp_pct": 50.771589796714665,
+      "fb_gva_share_of_gdp_pct": 1.565997567603953,
+      "wholesale_retail_gva_share_of_gdp_pct": 5.818355234785545
+    },
+    {
+      "year": 2019,
+      "gdp_production_approach_mop_mn": 435845.0,
+      "gva_all_industries_mop_mn": 435313.0,
+      "gva_tertiary_mop_mn": 416582.0,
+      "gva_gaming_mop_mn": 222534.0,
+      "gva_fb_mop_mn": 7007.0,
+      "gva_wholesale_retail_mop_mn": 24608.0,
+      "import_duties_mop_mn": 532.0,
+      "gaming_gva_share_of_gdp_pct": 51.058059631290945,
+      "fb_gva_share_of_gdp_pct": 1.6076816299372483,
+      "wholesale_retail_gva_share_of_gdp_pct": 5.646043891750507
+    },
+    {
+      "year": 2020,
+      "gdp_production_approach_mop_mn": 197811.0,
+      "gva_all_industries_mop_mn": 197209.0,
+      "gva_tertiary_mop_mn": 180030.0,
+      "gva_gaming_mop_mn": 41808.0,
+      "gva_fb_mop_mn": 3379.0,
+      "gva_wholesale_retail_mop_mn": 13004.0,
+      "import_duties_mop_mn": 602.0,
+      "gaming_gva_share_of_gdp_pct": 21.13532614465323,
+      "fb_gva_share_of_gdp_pct": 1.7081962074909889,
+      "wholesale_retail_gva_share_of_gdp_pct": 6.573951903584735
+    },
+    {
+      "year": 2021,
+      "gdp_production_approach_mop_mn": 245660.0,
+      "gva_all_industries_mop_mn": 244910.0,
+      "gva_tertiary_mop_mn": 225854.0,
+      "gva_gaming_mop_mn": 63496.0,
+      "gva_fb_mop_mn": 4277.0,
+      "gva_wholesale_retail_mop_mn": 20509.0,
+      "import_duties_mop_mn": 750.0,
+      "gaming_gva_share_of_gdp_pct": 25.847105755922822,
+      "fb_gva_share_of_gdp_pct": 1.741024179760645,
+      "wholesale_retail_gva_share_of_gdp_pct": 8.348530489294147
+    },
+    {
+      "year": 2022,
+      "gdp_production_approach_mop_mn": 202417.0,
+      "gva_all_industries_mop_mn": 201544.0,
+      "gva_tertiary_mop_mn": 182890.0,
+      "gva_gaming_mop_mn": 29821.0,
+      "gva_fb_mop_mn": 3346.0,
+      "gva_wholesale_retail_mop_mn": 16394.0,
+      "import_duties_mop_mn": 873.0,
+      "gaming_gva_share_of_gdp_pct": 14.732458242143693,
+      "fb_gva_share_of_gdp_pct": 1.6530232144533314,
+      "wholesale_retail_gva_share_of_gdp_pct": 8.099122109309
+    },
+    {
+      "year": 2023,
+      "gdp_production_approach_mop_mn": 355184.0,
+      "gva_all_industries_mop_mn": 354275.0,
+      "gva_tertiary_mop_mn": 334281.0,
+      "gva_gaming_mop_mn": 136095.0,
+      "gva_fb_mop_mn": 7403.0,
+      "gva_wholesale_retail_mop_mn": 27697.0,
+      "import_duties_mop_mn": 909.0,
+      "gaming_gva_share_of_gdp_pct": 38.31675976395333,
+      "fb_gva_share_of_gdp_pct": 2.0842718140456777,
+      "wholesale_retail_gva_share_of_gdp_pct": 7.797930086940854
+    },
+    {
+      "year": 2024,
+      "gdp_production_approach_mop_mn": 385442.0,
+      "gva_all_industries_mop_mn": 384537.0,
+      "gva_tertiary_mop_mn": 365876.0,
+      "gva_gaming_mop_mn": 166695.0,
+      "gva_fb_mop_mn": 8438.0,
+      "gva_wholesale_retail_mop_mn": 23750.0,
+      "import_duties_mop_mn": 905.0,
+      "gaming_gva_share_of_gdp_pct": 43.24775193154872,
+      "fb_gva_share_of_gdp_pct": 2.1891750250361923,
+      "wholesale_retail_gva_share_of_gdp_pct": 6.161757151529932
+    }
+  ],
+  "verification_notes": [
+    {
+      "item": "酒店业场所入住率 定义",
+      "finding": "入住客房数 ÷ 可供应客房总数（%）",
+      "source": "data.gov.mo 数据集「酒店業場所入住率」摘要（DSEC 提供）",
+      "status": "已核实"
+    },
+    {
+      "item": "2022-07 统计覆盖范围",
+      "finding": "向公众提供住宿服务的酒店业场所 115 间（不包括用作医学观察及自我健康管理的场所），可供应客房同比 -10.9% 至 3.2 万间；7 月住客 30.9 万人次（-55.6%，其中本地住客 5.1 万、内地住客 23.8 万），平均留宿 2.1 晚",
+      "source": "DSEC 新闻稿《2022年7月旅行团及酒店入住率》(gcs.gov.mo/detail/zh-hans/N22HcHi7dg)",
+      "status": "已核实"
+    },
+    {
+      "item": "2022-07 与访客量矛盾的解释",
+      "finding": "住客按常住地统计（含在澳的非本地居民如外地雇员/学生），入境旅客按跨境人次统计；两者统计单位不同，且分母已剔除隔离用途场所并同比缩减 10.9%，故 9,759 人次的入境流量与 38.8% 的存量型入住率并不矛盾",
+      "source": "同上 + DSEC 统计方法",
+      "status": "已核实（真实事件，非数据错误）"
+    },
+    {
+      "item": "数值差异",
+      "finding": "本项目序列 2022-07 = 38.8%，DSEC 新闻稿为 38.1%（差 0.7 个百分点）",
+      "source": "data.gov.mo API vs DSEC 新闻稿",
+      "status": "待核实（可能为后续修订或口径差异）"
+    },
+    {
+      "item": "对 RQ1 主回归的影响",
+      "finding": "2022-07 属 Pandemic 期，不在 Pre/Post 主样本内，不影响 RQ1 整合",
+      "source": "分期定义",
+      "status": "已确认"
+    }
+  ],
+  "gva_source": {
+    "60854": "DSEC API 实时抓取",
+    "60227": "DSEC API 实时抓取",
+    "60234": "DSEC API 实时抓取",
+    "60247": "DSEC API 实时抓取",
+    "60238": "DSEC API 实时抓取",
+    "60236": "DSEC API 实时抓取",
+    "60866": "DSEC API 实时抓取"
+  }
+}

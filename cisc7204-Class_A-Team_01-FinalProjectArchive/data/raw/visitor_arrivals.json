@@ -1,0 +1,437 @@
+{
+  "requestId": "afa93a2c-4a6e-41c2-a0bd-9a3d3c7b8f44",
+  "success": true,
+  "errorType": null,
+  "errorMessage": null,
+  "value": {
+    "title": "入境旅客",
+    "unit": "人次",
+    "minYear": "2008",
+    "maxYear": "2026",
+    "periodType": "月度",
+    "indicatorRemarks": null,
+    "values": [
+      {
+        "value": "2741465",
+        "periodString": "2018年1月",
+        "remarks": null
+      },
+      {
+        "value": "3070937",
+        "periodString": "2018年2月",
+        "remarks": null
+      },
+      {
+        "value": "2733311",
+        "periodString": "2018年3月",
+        "remarks": null
+      },
+      {
+        "value": "2960879",
+        "periodString": "2018年4月",
+        "remarks": null
+      },
+      {
+        "value": "2704745",
+        "periodString": "2018年5月",
+        "remarks": null
+      },
+      {
+        "value": "2602853",
+        "periodString": "2018年6月",
+        "remarks": null
+      },
+      {
+        "value": "3034297",
+        "periodString": "2018年7月",
+        "remarks": null
+      },
+      {
+        "value": "3403503",
+        "periodString": "2018年8月",
+        "remarks": null
+      },
+      {
+        "value": "2561274",
+        "periodString": "2018年9月",
+        "remarks": null
+      },
+      {
+        "value": "3154291",
+        "periodString": "2018年10月",
+        "remarks": null
+      },
+      {
+        "value": "3266283",
+        "periodString": "2018年11月",
+        "remarks": null
+      },
+      {
+        "value": "3569825",
+        "periodString": "2018年12月",
+        "remarks": null
+      },
+      {
+        "value": "3425126",
+        "periodString": "2019年1月",
+        "remarks": null
+      },
+      {
+        "value": "3545701",
+        "periodString": "2019年2月",
+        "remarks": null
+      },
+      {
+        "value": "3388931",
+        "periodString": "2019年3月",
+        "remarks": null
+      },
+      {
+        "value": "3432187",
+        "periodString": "2019年4月",
+        "remarks": null
+      },
+      {
+        "value": "3396835",
+        "periodString": "2019年5月",
+        "remarks": null
+      },
+      {
+        "value": "3095853",
+        "periodString": "2019年6月",
+        "remarks": null
+      },
+      {
+        "value": "3530233",
+        "periodString": "2019年7月",
+        "remarks": null
+      },
+      {
+        "value": "3623116",
+        "periodString": "2019年8月",
+        "remarks": null
+      },
+      {
+        "value": "2764924",
+        "periodString": "2019年9月",
+        "remarks": null
+      },
+      {
+        "value": "3209751",
+        "periodString": "2019年10月",
+        "remarks": null
+      },
+      {
+        "value": "2910118",
+        "periodString": "2019年11月",
+        "remarks": null
+      },
+      {
+        "value": "3083406",
+        "periodString": "2019年12月",
+        "remarks": null
+      },
+      {
+        "value": "2850465",
+        "periodString": "2020年1月",
+        "remarks": null
+      },
+      {
+        "value": "156394",
+        "periodString": "2020年2月",
+        "remarks": null
+      },
+      {
+        "value": "212311",
+        "periodString": "2020年3月",
+        "remarks": null
+      },
+      {
+        "value": "11041",
+        "periodString": "2020年4月",
+        "remarks": null
+      },
+      {
+        "value": "16133",
+        "periodString": "2020年5月",
+        "remarks": null
+      },
+      {
+        "value": "22556",
+        "periodString": "2020年6月",
+        "remarks": null
+      },
+      {
+        "value": "74006",
+        "periodString": "2020年7月",
+        "remarks": null
+      },
+      {
+        "value": "227113",
+        "periodString": "2020年8月",
+        "remarks": null
+      },
+      {
+        "value": "449085",
+        "periodString": "2020年9月",
+        "remarks": null
+      },
+      {
+        "value": "581986",
+        "periodString": "2020年10月",
+        "remarks": null
+      },
+      {
+        "value": "636351",
+        "periodString": "2020年11月",
+        "remarks": null
+      },
+      {
+        "value": "659407",
+        "periodString": "2020年12月",
+        "remarks": null
+      },
+      {
+        "value": "556765",
+        "periodString": "2021年1月",
+        "remarks": null
+      },
+      {
+        "value": "427122",
+        "periodString": "2021年2月",
+        "remarks": null
+      },
+      {
+        "value": "754541",
+        "periodString": "2021年3月",
+        "remarks": null
+      },
+      {
+        "value": "794819",
+        "periodString": "2021年4月",
+        "remarks": null
+      },
+      {
+        "value": "866063",
+        "periodString": "2021年5月",
+        "remarks": null
+      },
+      {
+        "value": "528519",
+        "periodString": "2021年6月",
+        "remarks": null
+      },
+      {
+        "value": "789407",
+        "periodString": "2021年7月",
+        "remarks": null
+      },
+      {
+        "value": "409207",
+        "periodString": "2021年8月",
+        "remarks": null
+      },
+      {
+        "value": "629085",
+        "periodString": "2021年9月",
+        "remarks": null
+      },
+      {
+        "value": "328245",
+        "periodString": "2021年10月",
+        "remarks": null
+      },
+      {
+        "value": "801300",
+        "periodString": "2021年11月",
+        "remarks": null
+      },
+      {
+        "value": "820870",
+        "periodString": "2021年12月",
+        "remarks": null
+      },
+      {
+        "value": "694430",
+        "periodString": "2022年1月",
+        "remarks": null
+      },
+      {
+        "value": "655505",
+        "periodString": "2022年2月",
+        "remarks": null
+      },
+      {
+        "value": "526912",
+        "periodString": "2022年3月",
+        "remarks": null
+      },
+      {
+        "value": "606841",
+        "periodString": "2022年4月",
+        "remarks": null
+      },
+      {
+        "value": "600748",
+        "periodString": "2022年5月",
+        "remarks": null
+      },
+      {
+        "value": "380671",
+        "periodString": "2022年6月",
+        "remarks": null
+      },
+      {
+        "value": "9759",
+        "periodString": "2022年7月",
+        "remarks": null
+      },
+      {
+        "value": "331397",
+        "periodString": "2022年8月",
+        "remarks": null
+      },
+      {
+        "value": "557842",
+        "periodString": "2022年9月",
+        "remarks": null
+      },
+      {
+        "value": "580333",
+        "periodString": "2022年10月",
+        "remarks": null
+      },
+      {
+        "value": "366511",
+        "periodString": "2022年11月",
+        "remarks": null
+      },
+      {
+        "value": "389390",
+        "periodString": "2022年12月",
+        "remarks": null
+      },
+      {
+        "value": "1397748",
+        "periodString": "2023年1月",
+        "remarks": null
+      },
+      {
+        "value": "1593743",
+        "periodString": "2023年2月",
+        "remarks": null
+      },
+      {
+        "value": "1956867",
+        "periodString": "2023年3月",
+        "remarks": null
+      },
+      {
+        "value": "2274050",
+        "periodString": "2023年4月",
+        "remarks": null
+      },
+      {
+        "value": "2213807",
+        "periodString": "2023年5月",
+        "remarks": null
+      },
+      {
+        "value": "2209662",
+        "periodString": "2023年6月",
+        "remarks": null
+      },
+      {
+        "value": "2759544",
+        "periodString": "2023年7月",
+        "remarks": null
+      },
+      {
+        "value": "3221691",
+        "periodString": "2023年8月",
+        "remarks": null
+      },
+      {
+        "value": "2301056",
+        "periodString": "2023年9月",
+        "remarks": null
+      },
+      {
+        "value": "2757308",
+        "periodString": "2023年10月",
+        "remarks": null
+      },
+      {
+        "value": "2583597",
+        "periodString": "2023年11月",
+        "remarks": null
+      },
+      {
+        "value": "2943930",
+        "periodString": "2023年12月",
+        "remarks": null
+      },
+      {
+        "value": "2861609",
+        "periodString": "2024年1月",
+        "remarks": null
+      },
+      {
+        "value": "3293564",
+        "periodString": "2024年2月",
+        "remarks": null
+      },
+      {
+        "value": "2720584",
+        "periodString": "2024年3月",
+        "remarks": null
+      },
+      {
+        "value": "2600717",
+        "periodString": "2024年4月",
+        "remarks": null
+      },
+      {
+        "value": "2692191",
+        "periodString": "2024年5月",
+        "remarks": null
+      },
+      {
+        "value": "2551318",
+        "periodString": "2024年6月",
+        "remarks": null
+      },
+      {
+        "value": "3021189",
+        "periodString": "2024年7月",
+        "remarks": null
+      },
+      {
+        "value": "3651731",
+        "periodString": "2024年8月",
+        "remarks": null
+      },
+      {
+        "value": "2528011",
+        "periodString": "2024年9月",
+        "remarks": null
+      },
+      {
+        "value": "3135358",
+        "periodString": "2024年10月",
+        "remarks": null
+      },
+      {
+        "value": "2832041",
+        "periodString": "2024年11月",
+        "remarks": null
+      },
+      {
+        "value": "3040337",
+        "periodString": "2024年12月",
+        "remarks": null
+      }
+    ]
+  },
+  "responseTime": "2026-10-29T19:44:50"
+}

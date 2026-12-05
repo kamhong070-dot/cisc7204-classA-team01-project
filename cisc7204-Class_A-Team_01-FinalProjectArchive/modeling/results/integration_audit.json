@@ -1,0 +1,29 @@
+{
+  "date": "2026-11-04",
+  "RQ1_unchanged": true,
+  "RQ2_unchanged": true,
+  "source_zip_sha256": "8e87313f34a59c538dcb44804ac095f5be17496b1ddeedaa4e96c36492da8628",
+  "stored_teammate_notebook_errors": 0,
+  "within_period_log_change_correlations": {
+    "pre": {
+      "n": 23,
+      "r": 0.6774619646612768,
+      "p_iid": 0.0003833722374111905
+    },
+    "post": {
+      "n": 23,
+      "r": 0.6559117767161894,
+      "p_iid": 0.0006782577599673702
+    }
+  },
+  "supplied_gva_share_arithmetic_passed": true,
+  "gdp_less_total_gva_and_duties_mop_mn": [
+    -1.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+  ]
+}

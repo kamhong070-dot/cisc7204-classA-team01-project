@@ -1,0 +1,7 @@
+﻿date,regime,variable,value,z_within_regime,method,classification,evidence_or_note
+2019-09,Pre (2018-2019),hotel_occupancy,84.6,-2.5674826604211165,"IQR(1.5×) outside [85.5,96.3]",A,访客与入住率的季节性低谷月（Pre 期 9 月指数 85.0），真实季节效应
+2020-01,Pandemic (2020-2022),visitor_arrivals,2850465.0,4.926728929540832,"IQR(1.5×) outside [-158198.2,1145287.8]; |z|>3 within regime",A,疫情前最后一个正常月份，因被划入 Pandemic 期而被判“异常高”；体制边界月，非数据错误
+2020-01,Pandemic (2020-2022),hotel_occupancy,81.0,2.5665977184146302,"IQR(1.5×) outside [5.7,71.8]",A,疫情前最后一个正常月份，因被划入 Pandemic 期而被判“异常高”；体制边界月，非数据错误
+2020-01,Pandemic (2020-2022),gaming_revenue,22126.0,4.243282983550685,"IQR(1.5×) outside [-4568.1,14618.9]; |z|>3 within regime",A,疫情前最后一个正常月份，因被划入 Pandemic 期而被判“异常高”；体制边界月，非数据错误
+2023-01,Post (2023-2024),hotel_occupancy,71.4,-2.4857973935077564,"IQR(1.5×) outside [72.2,98.2]",A,全面通关重启首月，相对 Post 期仍偏低；体制边界月，非数据错误
+2023-02,Post (2023-2024),gaming_revenue,10324.0,-2.473009418128799,"IQR(1.5×) outside [10518.0,23738.0]",A,重启后第二个月（GGR 仍处爬坡初期），体制边界月，非数据错误

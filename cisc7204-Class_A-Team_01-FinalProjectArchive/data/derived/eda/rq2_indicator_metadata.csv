@@ -1,0 +1,8 @@
+﻿field,indicator_id,official_name_cn,official_name_en,tree_path_cn,unit,frequency,source,note
+total_income,60854,以当年生产者价格按生产法计算的本地生产总值,"GDP at current producers' prices, production approach",国民经济 -- 以当年生产者价格按生产法计算的本地生产总值,百万澳门元,年度,DSEC 时间序列数据库 Web Service (TimeSeriesDatabase.asmx/getIndicatorByID),是 GDP（生产法、当年生产者价格），不是行业总收入；与市价 GDP 相差产品税净额（含入口税）
+gaming_income,1051,幸运博彩,Game of chance (gross gaming revenue),旅游及服务 -- 博彩 -- 博彩毛收入 -- 幸运博彩,百万澳门元,月/季/年,DSEC 时间序列数据库 Web Service；DICJ 月报同口径,营业收入（毛收入）口径，不是增加值；除以 GDP 不能得到 GDP 贡献
+restaurant_income,30095,收入,Revenue,旅游及服务 -- 饮食业调查 -- 总数 -- 收入,千澳门元,年度,DSEC 时间序列数据库 Web Service (getIndicatorByID),饮食业调查的营业收入，不是增加值
+retail_income,8579,收益,Receipts,分销及价格 -- 批发及零售业调查 -- 零售业 -- 整体 -- 收益,千澳门元,年度,DSEC 时间序列数据库 Web Service (getIndicatorByID),零售业收益，不是增加值
+（建议替换）行业增加值,60247,博彩及博彩中介业增加值,Gross value added: gaming and gaming intermediary activities,国民经济 -- ... -- 第三产业 -- 博彩及博彩中介业,百万澳门元,年度,DSEC 时间序列数据库,计算博彩业 GDP 贡献应使用该增加值口径
+（建议替换）行业增加值,60238,饮食业增加值,Gross value added: food & beverage activities,国民经济 -- ... -- 第三产业 -- 饮食业,百万澳门元,年度,DSEC 时间序列数据库,饮食业增加值
+（建议替换）行业增加值,60236,批发及零售业增加值,Gross value added: wholesale and retail trade,国民经济 -- ... -- 第三产业 -- 批发及零售业,百万澳门元,年度,DSEC 时间序列数据库,批发及零售业为合并口径，非纯零售，比较时须说明
